@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good evening, I'm OwenHolt69672 🙌
 
-<!--
-**OwenHolt69672/OwenHolt69672** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer · Indonesian native, Turkish speaker
 
-Here are some ideas to get you started:
+**A few things about me:** Frontend developer · Java.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Dart` · `OCaml` · `Java` · `C++` · `Python & PyTorch` · `R`
+
+**On my radar:** CSS, testing and side projects
+
+**Right now:** Learning Rust and Go; Exploring distributed systems; Around Beijing, China.
+
+**Beyond code:** Enjoys woodworking and tabletop RPGs. Collecting hobbies faster than time.
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
